@@ -1,0 +1,19 @@
+build/
+out/
+cmake-build-*/
+*.vst3/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+tools/
+Nouita logo design file/
+promo/
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+compile_commands.json
