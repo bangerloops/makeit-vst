@@ -8,9 +8,14 @@ cmake-build-*/
 *.obj
 *.lib
 *.exp
+# Local toolchain, build helper & unused design/promo assets
 tools/
+build.bat
 Nouita logo design file/
 promo/
+Assets/icons/
+Assets/*.svg
+Assets/makeit_logo_*.png
 .vs/
 .vscode/
 .idea/
