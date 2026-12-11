@@ -1,6 +1,11 @@
 # MAKEIT — Open-Source VST3 & Standalone Audio Plugin
 
-**MAKEIT** is a free, open-source C++17 / JUCE audio plugin created by **Nouita / [BangerLoops](https://bangerloops.com)**.
+![MAKEIT VST3 Plugin UI](docs/makeit-ui.jpg)
+
+**MAKEIT** is a free, open-source C++17 / JUCE audio plugin created by **Nouita / [BangerLoops](https://bangerloops.com/makeit)**.
+
+- **Official Page & Free Download:** [bangerloops.com/makeit](https://bangerloops.com/makeit)
+- **GitHub Releases (Windows VST3 + Standalone):** [Latest Release](https://github.com/bangerloops/makeit-vst/releases)
 
 Instead of wrestling with technical parameters, producers shape audio directly through **12 musical controls**:
 `BRIGHTER` · `WIDER` · `WARMER` · `PUNCHIER` · `FULLER` · `SMOOTHER` · `LOUDER` · `CLEANER` · `DEEPER` · `MORE SPACE` · `MORE PRESENCE` · `TIGHTER`
